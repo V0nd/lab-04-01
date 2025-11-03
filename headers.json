@@ -1,0 +1,94 @@
+[
+  {
+    "url": "http://scanme.nmap.org",
+    "status": 200,
+    "final_url": "http://scanme.nmap.org/",
+    "server": "Apache/2.4.7 (Ubuntu)",
+    "content_type": "text/html",
+    "content_length": "2068"
+  },
+  {
+    "url": "https://scanme.nmap.org",
+    "error": "HTTPSConnectionPool(host='scanme.nmap.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f7d08aa8d70>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
+  },
+  {
+    "url": "http://example.com",
+    "status": 200,
+    "final_url": "http://example.com/",
+    "server": null,
+    "content_type": "text/html",
+    "content_length": "363"
+  },
+  {
+    "url": "https://example.com",
+    "status": 200,
+    "final_url": "https://example.com/",
+    "server": null,
+    "content_type": "text/html",
+    "content_length": "363"
+  },
+  {
+    "url": "http://httpbin.org",
+    "status": 502,
+    "final_url": "http://httpbin.org/",
+    "server": "awselb/2.0",
+    "content_type": "text/html",
+    "content_length": "122"
+  },
+  {
+    "url": "https://httpbin.org",
+    "status": 200,
+    "final_url": "https://httpbin.org/",
+    "server": "gunicorn/19.9.0",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": "9593"
+  },
+  {
+    "url": "http://pagenotfound.cz",
+    "status": 200,
+    "final_url": "https://pagenotfound.cz/",
+    "server": "envoy",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  {
+    "url": "https://pagenotfound.cz",
+    "status": 200,
+    "final_url": "https://pagenotfound.cz/",
+    "server": "envoy",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  {
+    "url": "http://seznam.cz",
+    "status": 200,
+    "final_url": "https://www.seznam.cz/",
+    "server": "envoy",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": null
+  },
+  {
+    "url": "https://seznam.cz",
+    "status": 200,
+    "final_url": "https://www.seznam.cz/",
+    "server": "envoy",
+    "content_type": "text/html; charset=UTF-8",
+    "content_length": null
+  },
+  {
+    "url": "http://geoguessr.com",
+    "status": 200,
+    "final_url": "https://www.geoguessr.com/",
+    "server": "cloudflare",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  },
+  {
+    "url": "https://geoguessr.com",
+    "status": 200,
+    "final_url": "https://www.geoguessr.com/",
+    "server": "cloudflare",
+    "content_type": "text/html; charset=utf-8",
+    "content_length": null
+  }
+]

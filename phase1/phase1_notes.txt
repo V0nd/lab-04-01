@@ -1,0 +1,52 @@
+1. What status line did you get and what does it mean?
+I got 200, it means OK
+
+2. What is the Server header value? Is it specific (nginx/1.22) or generic?
+It is specific - Apache/2.4.7 (Ubuntu)
+
+3. What is the <title> of the page (if present)?
+Go ahead and ScanMe!
+
+4. Do you see any <form> elements? What are their action attributes (copy them)?
+   <form class="nst-search" id="nst-head-search" action="/search/">
+    <input class="nst-search-q" name="q" type="search" placeholder="Site Search">
+    <button class="nst-search-button" title="Search">
+     <img style="width:100%;aspect-ratio:1/1;" alt="" aria-hidden="true"
+      src="/shared/images/nst-icons.svg#search">
+     </button>
+   </form>
+
+   <form class="nst-search" id="nst-head-search" action="/search/">
+    <input class="nst-search-q" name="q" type="search" placeholder="Site Search">
+    <button class="nst-search-button" title="Search">
+     <img style="width:100%;aspect-ratio:1/1;" alt="" aria-hidden="true"
+      src="/shared/images/nst-icons.svg#search">
+     </button>
+   </form>
+
+   user can type in a query and when the button is pressed it will send a data to the website
+
+5. Did requests and curl report the same status and server header?
+yes
+
+6. If different, what header or other factor might explain it (redirects, default headers, user agent)?
+different user-agent can mean different behavior
+forgetting the -L for redirects in curl
+
+7. Did the response change (status, server header, content-length) when the User-Agent was MyTestAgent/1.0?
+The content legnth is longer for the different User-Agent, 177 vs 172
+
+8. If it had changed, what could that mean about the server’s defenses?
+The server could check for the User-Agent and deny access to some of them
+
+Short synthesis answering:
+What three pieces of information from the steps above would be most useful in a reconnaissance report, and why?
+One quick defensive suggestion an admin could use to reduce information leakage from headers.
+
+The status is definitely one of the most useful elements in a reconnaissance report
+because the who doing the recon can see if the page is running or on which side
+the error lies, the next is server header value => there could be vulnerabilities
+in the version of the server, trying different user agents is a last one, you can see
+how the server reacts to different agents
+admin could hide the server header so the users do not see it
+

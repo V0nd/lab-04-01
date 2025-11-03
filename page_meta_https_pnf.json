@@ -1,0 +1,33 @@
+{
+  "url": "https://pagenotfound.cz",
+  "title": "Page Not Found",
+  "meta_description": null,
+  "forms": [
+    {
+      "method": "POST",
+      "action": "https://pagenotdound.us18.list-manage.com/subscribe/post?u=30510fee32af9326772465eef&id=e4bf3ea43c&f_id=00dfe7e1f0",
+      "inputs": [
+        {
+          "name": "EMAIL",
+          "type": "email",
+          "value": null
+        },
+        {
+          "name": "u",
+          "type": "hidden",
+          "value": "30510fee32af9326772465eef"
+        },
+        {
+          "name": "id",
+          "type": "hidden",
+          "value": "e4bf3ea43c"
+        },
+        {
+          "name": "b_30510fee32af9326772465eef_e4bf3ea43c",
+          "type": "hidden",
+          "value": ""
+        }
+      ]
+    }
+  ]
+}

@@ -9,15 +9,7 @@
   },
   {
     "url": "https://scanme.nmap.org",
-    "error": "HTTPSConnectionPool(host='scanme.nmap.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x7f7d08aa8d70>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
-  },
-  {
-    "url": "http://example.com",
-    "status": 200,
-    "final_url": "http://example.com/",
-    "server": null,
-    "content_type": "text/html",
-    "content_length": "363"
+    "error": "HTTPSConnectionPool(host='scanme.nmap.org', port=443): Max retries exceeded with url: / (Caused by NewConnectionError('<urllib3.connection.HTTPSConnection object at 0x798f37124d10>: Failed to establish a new connection: [Errno 101] Network is unreachable'))"
   },
   {
     "url": "https://example.com",
@@ -28,66 +20,50 @@
     "content_length": "363"
   },
   {
-    "url": "http://httpbin.org",
-    "status": 502,
-    "final_url": "http://httpbin.org/",
-    "server": "awselb/2.0",
+    "url": "http://example.com",
+    "status": 200,
+    "final_url": "http://example.com/",
+    "server": null,
     "content_type": "text/html",
-    "content_length": "122"
+    "content_length": "363"
   },
   {
-    "url": "https://httpbin.org",
-    "status": 200,
-    "final_url": "https://httpbin.org/",
-    "server": "gunicorn/19.9.0",
-    "content_type": "text/html; charset=utf-8",
-    "content_length": "9593"
+    "url": "https://httpbin.orh",
+    "error": "HTTPSConnectionPool(host='httpbin.orh', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x798f371255b0>: Failed to resolve 'httpbin.orh' ([Errno -2] Name or service not known)\"))"
   },
   {
-    "url": "http://pagenotfound.cz",
-    "status": 200,
-    "final_url": "https://pagenotfound.cz/",
-    "server": "envoy",
-    "content_type": "text/html; charset=utf-8",
-    "content_length": null
+    "url": "http://httpbin.org",
+    "error": "HTTPConnectionPool(host='httpbin.org', port=80): Read timed out. (read timeout=5)"
   },
   {
-    "url": "https://pagenotfound.cz",
+    "url": "http://jsonplaceholder.typicode.com/",
     "status": 200,
-    "final_url": "https://pagenotfound.cz/",
-    "server": "envoy",
-    "content_type": "text/html; charset=utf-8",
-    "content_length": null
-  },
-  {
-    "url": "http://seznam.cz",
-    "status": 200,
-    "final_url": "https://www.seznam.cz/",
-    "server": "envoy",
+    "final_url": "http://jsonplaceholder.typicode.com/",
+    "server": "cloudflare",
     "content_type": "text/html; charset=UTF-8",
     "content_length": null
   },
   {
-    "url": "https://seznam.cz",
+    "url": "https://jsonplaceholder.typicode.com",
     "status": 200,
-    "final_url": "https://www.seznam.cz/",
-    "server": "envoy",
+    "final_url": "https://jsonplaceholder.typicode.com/",
+    "server": "cloudflare",
     "content_type": "text/html; charset=UTF-8",
     "content_length": null
   },
   {
-    "url": "http://geoguessr.com",
+    "url": "https://ab-as-httpstatus-app1.azurewebsites.net/",
     "status": 200,
-    "final_url": "https://www.geoguessr.com/",
-    "server": "cloudflare",
+    "final_url": "https://ab-as-httpstatus-app1.azurewebsites.net/",
+    "server": "Kestrel",
     "content_type": "text/html; charset=utf-8",
     "content_length": null
   },
   {
-    "url": "https://geoguessr.com",
+    "url": "http://ab-as-httpstatus-app1.azurewebsites.net/",
     "status": 200,
-    "final_url": "https://www.geoguessr.com/",
-    "server": "cloudflare",
+    "final_url": "https://ab-as-httpstatus-app1.azurewebsites.net/",
+    "server": "Kestrel",
     "content_type": "text/html; charset=utf-8",
     "content_length": null
   }

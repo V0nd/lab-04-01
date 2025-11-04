@@ -1,0 +1,12 @@
+{
+  "url": "https://ab-as-httpstatus-app1.azurewebsites.net/",
+  "title": "httpstat.us",
+  "meta_description": null,
+  "forms": [],
+  "keyword_counts": {
+    "admin": 0,
+    "login": 1,
+    "debug": 0,
+    "error": 5
+  }
+}
